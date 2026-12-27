@@ -1,0 +1,13 @@
+# Maven & Java
+target/
+*.jar
+*.war
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Environment & Secrets
+.env
+*.pem
